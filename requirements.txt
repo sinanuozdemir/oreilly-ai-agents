@@ -16,3 +16,4 @@ openai-agents
 smolagents
 google-adk
 ddgs
+langchain-mcp-adapters
