@@ -135,7 +135,7 @@ python3 -m jupyter notebook
 
 	-  **[ReAct Agents in LangGraph + MCP + Tool Positional Bias](notebooks/LangGraph_React%20-%20MCP%20+%20Tool%20Selection.ipynb)** - Integrating MCP with a ReAct Agent in Langgraph + Testing for Positional Bias
 
-	-  **[Simple MCP Integration](notebooks/simple_mcp.ipynb)** - Connecting a ReAct Agent to an MCP server for tool use
+	-  **[Simple MCP Integration](notebooks/simple_mcp.ipynb)** - Connecting a ReAct Agent to an MCP server for tool use, first a local stdio server, then a remote Streamable HTTP server (Floo)
 
 	- **[LangGraph Agents playing Chess](https://colab.research.google.com/drive/1NMb4H8q-N0ZgEdaiDd6qUaBLD21yLejD?usp=sharing)** - An implementation of two ReAct Agents playing Chess with each other
 
